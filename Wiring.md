@@ -30,7 +30,7 @@
     <li><strong>Heavy Duty Extension Cables:</strong> Replace weak stock cables with heavy-duty servo and encoder extensions, especially for mechanisms with movement.</li>
 </ul>
 
-<h2>🏆 Championship-Level Specific Recommendations</h2>
+<h2>🏆 Strong Recommendations For Worlds</h2>
 
 <h3>🔋 Power Wiring</h3>
 <ul>
@@ -77,12 +77,12 @@
 
 <h2>🚨 Critical Tips to Prevent Competition Failures</h2>
 <ul>
-    <li><strong>✅ Practice Field Stress-Test:</strong> Each week, subject the robot to physical shock testing (dropping, rough driving) and verify zero disconnects.</li>
-    <li><strong>✅ Thermal Load Test:</strong> Run full auto > teleop cycles to monitor hub and motor temps and verify no overheating cables.</li>
-    <li><strong>✅ Fast Field Repair:</strong> Pre-cut backup cables, pre-crimp connectors, and have spares ready in your competition pit.</li>
+    <li><strong>Practice Field Stress-Test:</strong> Each week, subject the robot to physical shock testing (dropping, rough driving) and verify zero disconnects.</li>
+    <li><strong>Thermal Load Test:</strong> Run full auto > teleop cycles to monitor hub and motor temps and verify no overheating cables.</li>
+    <li><strong>Fast Field Repair:</strong> Pre-cut backup cables, pre-crimp connectors, and have spares ready in your competition pit.</li>
 </ul>
 
-<h2>🔥 Final Pro Team Checklist</h2>
+<h2> Final Team Checklist</h2>
 <ul>
     <li>✅ Wiring documentation complete and up-to-date</li>
     <li>✅ Modular electronics board with labeled quick-disconnects</li>
