@@ -167,7 +167,7 @@
 
 <hr>
 
-<p>Let’s use this roadmap to <strong>outthink, outbuild, and out-execute</strong> the competition. This is the season we can break through.</p>
+<p> Use this roadmap to <strong>outthink, outbuild, and out-execute</strong> the competition. This is the season you can break through.</p>
 <p><strong>The season begins now.</strong></p>
 
 </body>
